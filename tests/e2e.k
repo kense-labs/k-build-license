@@ -11,5 +11,8 @@ fn main() {
 
     let r3 = build_license::collect_licenses("GPL-3.0", true);
     assert(r3.ok && r3.category == 2);
+    assert(build_license::license_diagnostic(99) == "unknown_error");
+    let e1 = build_license::collect_licenses("PROPRIETARY", false);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }

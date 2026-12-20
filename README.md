@@ -1,6 +1,6 @@
 # k-build-license
 
-K0898 · 授权声明汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0898 · 授权声明汇总 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 开源授权声明合规汇总器，识别 SPDX 许可证分类（宽松 MIT/Apache-2.0/BSD-3-Clause vs 强著佐权 GPL-3.0），按策略拦截未授权或未知协议。
 
@@ -11,7 +11,7 @@ K0898 · 授权声明汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_license;`：
 
 ```sh
-k add kense-labs/k-build-license --version "^0.1.0"
+k add kense-labs/k-build-license --version "^0.1.1"
 k lock
 k audit
 ```

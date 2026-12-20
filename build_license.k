@@ -1,7 +1,7 @@
 namespace build_license;
 
 import std;
-import .internal.core;
+import .internal.build_license_core;
 
 struct LicenseAudit {
     ok:              bool = false,
@@ -18,7 +18,7 @@ fn license_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn collect_licenses(spdx: const u8[:], allow_copyleft: bool) -> LicenseAudit {
-    let cls = core::classify_spdx(spdx);
+    let cls = build_license_core::classify_spdx(spdx);
     if cls == 0 {
         return LicenseAudit { ok: false, rc: 1, category: 0, notice_required: false };
     }

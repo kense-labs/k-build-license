@@ -1,4 +1,4 @@
-namespace core;
+namespace build_license_core;
 
 import std;
 

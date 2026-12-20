@@ -1,0 +1,8 @@
+{
+  "scope": "开源授权声明合规汇总器，识别 SPDX 许可证分类（宽松 MIT/Apache-2.0/BSD-3-Clause vs 强著佐权 GPL-3.0），按策略拦截未授权或未知协议。",
+  "domain": "5 种许可证 × 是否允许 GPL 策略共 20 组授权合规验证。",
+  "mutant": [
+    "    if cls == 2 && !allow_copyleft {",
+    "    if false && cls == 2 && !allow_copyleft {"
+  ]
+}

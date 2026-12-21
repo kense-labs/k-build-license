@@ -10,14 +10,14 @@ struct LicenseAudit {
     notice_required: bool = false,
 }
 
-fn license_diagnostic(rc: i64) -> const u8[:] {
+inline fn license_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unknown_spdx_license"; }
     if rc == 2 { return "copyleft_disallowed_by_policy"; }
     return "unknown_error";
 }
 
-fn collect_licenses(spdx: const u8[:], allow_copyleft: bool) -> LicenseAudit {
+inline fn collect_licenses(spdx: const u8[:], allow_copyleft: bool) -> LicenseAudit {
     let cls = build_license_core::classify_spdx(spdx);
     if cls == 0 {
         return LicenseAudit { ok: false, rc: 1, category: 0, notice_required: false };
